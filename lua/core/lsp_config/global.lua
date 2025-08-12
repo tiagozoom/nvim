@@ -1,7 +1,7 @@
 vim.api.nvim_create_autocmd('LspAttach', {
   callback = function(event)
     local bufmap = function(mode, rhs, lhs)
-      vim.keymap.set(mode, rhs, lhs, {buffer = event.buf})
+      vim.keymap.set(mode, rhs, lhs, { buffer = event.buf })
     end
 
     -- Go to definition
